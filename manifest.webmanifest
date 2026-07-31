@@ -1,0 +1,9 @@
+{
+  "name": "Mediora Diagnostics Demo by AJAYNXT",
+  "short_name": "Mediora",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7FBFA",
+  "theme_color": "#0A5D6B",
+  "icons": []
+}

@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0a5d6b">
+  <meta name="description" content="Mediora Diagnostics is a fictional diagnostic laboratory website concept by AJAYNXT, featuring test search, health packages, home collection, reports and corporate wellness enquiries.">
+  <meta name="keywords" content="diagnostic lab website, pathology lab website demo, health checkup booking, home sample collection, AJAYNXT">
+  <meta name="author" content="Ajay Saini">
+  <meta name="creator" content="AJAYNXT">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://diagnostic.ajaynxt.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mediora Diagnostics | AJAYNXT Demo">
+  <meta property="og:description" content="An original fictional diagnostic-lab website concept designed by AJAYNXT.">
+  <meta property="og:url" content="https://diagnostic.ajaynxt.com/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1600&q=88">
+  <meta property="og:site_name" content="AJAYNXT Portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <title>Mediora Diagnostics | Lab Website Demo by AJAYNXT</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"Organization",
+        "@id":"https://ajaynxt.com/#organization",
+        "name":"AJAYNXT",
+        "url":"https://ajaynxt.com/",
+        "telephone":"+91-99295-62585",
+        "email":"ajayx3neha@gmail.com",
+        "sameAs":["https://www.instagram.com/ajay_nxt_/"]
+      },
+      {
+        "@type":"Person",
+        "@id":"https://ajaynxt.com/#ajay-saini",
+        "name":"Ajay Saini",
+        "jobTitle":"Website Designer and Developer",
+        "url":"https://ajaynxt.com/",
+        "worksFor":{"@id":"https://ajaynxt.com/#organization"}
+      },
+      {
+        "@type":"WebSite",
+        "@id":"https://diagnostic.ajaynxt.com/#website",
+        "url":"https://diagnostic.ajaynxt.com/",
+        "name":"Mediora Diagnostics Demo",
+        "creator":{"@id":"https://ajaynxt.com/#ajay-saini"},
+        "publisher":{"@id":"https://ajaynxt.com/#organization"}
+      },
+      {
+        "@type":"CreativeWork",
+        "@id":"https://diagnostic.ajaynxt.com/#creativework",
+        "name":"Mediora Diagnostics Website Concept",
+        "description":"A fictional diagnostic laboratory website concept created as an AJAYNXT portfolio demonstration.",
+        "url":"https://diagnostic.ajaynxt.com/",
+        "creator":{"@id":"https://ajaynxt.com/#ajay-saini"}
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="demo-strip" role="note">
+    <span>THIS IS NOT AN OFFICIAL DIAGNOSTIC BRAND WEBSITE</span>
+    <i aria-hidden="true"></i>
+    <strong>FICTIONAL DEMO DESIGNED BY AJAYNXT</strong>
+    <a href="https://ajaynxt.com/" target="_blank" rel="noopener">AJAYNXT.COM</a>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" aria-label="Mediora Diagnostics home">
+      <img src="assets/logo-mark.svg" alt="" width="48" height="48">
+      <span>
+        <strong>MEDIORA</strong>
+        <small>DIAGNOSTICS · CLARITY IN CARE</small>
+      </span>
+    </a>
+
+    <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><b>Menu</b>
+    </button>
+
+    <nav id="mainNav" aria-label="Primary navigation">
+      <a href="#tests">Tests</a>
+      <a href="#packages">Packages</a>
+      <a href="#home-collection">Home Collection</a>
+      <a href="#quality">Quality</a>
+      <a href="#corporate">Corporate</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="report-button" type="button" data-open-report>View Reports</button>
+      <button class="book-button" type="button" data-open-booking>Book a Test</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">PREVENTIVE HEALTH · HOME COLLECTION · DIGITAL REPORTS</p>
+        <h1>Clear answers.<br>Closer care.</h1>
+        <p class="hero-lead">Book tests, compare health packages and schedule a trained sample collector from one calm, simple experience.</p>
+
+        <form class="test-search" id="heroSearch" role="search">
+          <label for="heroSearchInput">Search tests, packages or health concerns</label>
+          <div>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+            <input id="heroSearchInput" type="search" placeholder="Try CBC, thyroid, diabetes or full body checkup">
+            <button type="submit">Search</button>
+          </div>
+        </form>
+
+        <div class="quick-links">
+          <button type="button" data-quick-search="CBC">CBC</button>
+          <button type="button" data-quick-search="Thyroid">Thyroid</button>
+          <button type="button" data-quick-search="Diabetes">Diabetes</button>
+          <button type="button" data-quick-search="Vitamin">Vitamins</button>
+          <button type="button" data-quick-search="Full Body">Full Body</button>
+        </div>
+
+        <div class="hero-ctas">
+          <button class="button button-primary" type="button" data-open-booking>Book Home Collection</button>
+          <button class="button button-ghost" type="button" data-open-prescription>Upload Prescription</button>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1600&q=90" alt="Medical laboratory professional working with diagnostic samples" width="1400" height="1500">
+        <div class="hero-gradient"></div>
+
+        <article class="floating-card floating-top">
+          <span class="status-dot"></span>
+          <div>
+            <small>HOME COLLECTION</small>
+            <strong>Choose a convenient slot</strong>
+          </div>
+        </article>
+
+        <article class="floating-card floating-bottom">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h5M10 13h5M10 17h5"/></svg>
+          <div>
+            <small>REPORT ACCESS</small>
+            <strong>Demo digital reports flow</strong>
+          </div>
+        </article>
+      </div>
+
+      <div class="hero-trust">
+        <div><strong>7 days</strong><span>Home collection slots</span></div>
+        <div><strong>250+</strong><span>Demo tests & profiles</span></div>
+        <div><strong>4-step</strong><span>Simple booking journey</span></div>
+        <p>Illustrative demo information, not operational healthcare claims.</p>
+      </div>
+    </section>
+
+    <section class="service-ribbon" aria-label="Key services">
+      <button type="button" data-open-booking>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 18c3-8 13-8 16 0v8H8z"/><path d="M12 12a4 4 0 1 1 8 0v3M5 26h22"/></svg>
+        <span><small>AT YOUR DOORSTEP</small><strong>Book Home Collection</strong></span>
+      </button>
+      <button type="button" data-open-report>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h11l5 5v19H8z"/><path d="M19 4v6h6M12 16h8M12 21h8"/></svg>
+        <span><small>PRIVATE ACCESS</small><strong>View Demo Reports</strong></span>
+      </button>
+      <button type="button" data-open-prescription>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4h14v24H9z"/><path d="M13 10h6M13 15h6M13 20h4"/></svg>
+        <span><small>NEED GUIDANCE?</small><strong>Upload Prescription</strong></span>
+      </button>
+      <a href="#locator">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28s8-7 8-15a8 8 0 1 0-16 0c0 8 8 15 8 15Z"/><circle cx="16" cy="13" r="3"/></svg>
+        <span><small>NEARBY CENTRES</small><strong>Find a Demo Lab</strong></span>
+      </a>
+    </section>
+
+    <section class="section tests" id="tests">
+      <header class="section-heading reveal">
+        <div>
+          <p class="eyebrow dark">POPULAR TESTS</p>
+          <h2>Start with what<br>you need today.</h2>
+        </div>
+        <p>Searchable, filterable cards help patients understand preparation, sample type and expected report timing before they enquire.</p>
+      </header>
+
+      <div class="test-toolbar reveal">
+        <label>
+          <span>Search tests</span>
+          <input id="catalogSearch" type="search" placeholder="Search test name or health concern">
+        </label>
+
+        <div class="test-filters" id="testFilters">
+          <button class="active" type="button" data-test-filter="All">All</button>
+          <button type="button" data-test-filter="Routine">Routine</button>
+          <button type="button" data-test-filter="Heart">Heart</button>
+          <button type="button" data-test-filter="Hormone">Hormone</button>
+          <button type="button" data-test-filter="Vitamin">Vitamin</button>
+        </div>
+      </div>
+
+      <div class="test-grid" id="testGrid">
+        <article class="test-card reveal" data-category="Routine" data-keywords="cbc complete blood count infection anaemia">
+          <div class="test-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5c5 8 11 13 11 21a11 11 0 1 1-22 0c0-8 6-13 11-21Z"/><path d="M15 27c1 3 3 5 7 5"/></svg></div>
+          <small>ROUTINE BLOOD TEST</small>
+          <h3>Complete Blood Count</h3>
+          <p>Illustrative panel for haemoglobin, cells and platelets.</p>
+          <dl><div><dt>Preparation</dt><dd>No fasting</dd></div><div><dt>Report</dt><dd>Same day*</dd></div></dl>
+          <footer><strong>₹399 <span>demo price</span></strong><button type="button" data-test="Complete Blood Count">Add Test</button></footer>
+        </article>
+
+        <article class="test-card reveal" data-category="Hormone" data-keywords="thyroid tsh t3 t4 hormone metabolism">
+          <div class="test-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M12 9c7 3 9 9 8 15-1 5-5 8-9 5-5-4-4-15 1-20ZM28 9c-7 3-9 9-8 15 1 5 5 8 9 5 5-4 4-15-1-20Z"/></svg></div>
+          <small>HORMONE PROFILE</small>
+          <h3>Thyroid Profile</h3>
+          <p>Illustrative T3, T4 and TSH screening profile.</p>
+          <dl><div><dt>Preparation</dt><dd>As advised</dd></div><div><dt>Report</dt><dd>24 hours*</dd></div></dl>
+          <footer><strong>₹699 <span>demo price</span></strong><button type="button" data-test="Thyroid Profile">Add Test</button></footer>
+        </article>
+
+        <article class="test-card reveal" data-category="Heart" data-keywords="lipid cholesterol triglycerides heart cardiac">
+          <div class="test-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 33S6 25 7 15c1-8 11-10 13-3 2-7 12-5 13 3 1 10-13 18-13 18Z"/><path d="M10 21h6l2-5 4 10 3-5h5"/></svg></div>
+          <small>HEART HEALTH</small>
+          <h3>Lipid Profile</h3>
+          <p>Illustrative cholesterol and triglyceride profile.</p>
+          <dl><div><dt>Preparation</dt><dd>Fasting may apply</dd></div><div><dt>Report</dt><dd>24 hours*</dd></div></dl>
+          <footer><strong>₹549 <span>demo price</span></strong><button type="button" data-test="Lipid Profile">Add Test</button></footer>
+        </article>
+
+        <article class="test-card reveal" data-category="Routine" data-keywords="diabetes hba1c glucose blood sugar">
+          <div class="test-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5c5 8 11 13 11 21a11 11 0 1 1-22 0c0-8 6-13 11-21Z"/><path d="m14 24 4 4 8-9"/></svg></div>
+          <small>DIABETES MONITORING</small>
+          <h3>HbA1c</h3>
+          <p>Illustrative average blood-glucose monitoring test.</p>
+          <dl><div><dt>Preparation</dt><dd>No fasting</dd></div><div><dt>Report</dt><dd>24 hours*</dd></div></dl>
+          <footer><strong>₹499 <span>demo price</span></strong><button type="button" data-test="HbA1c">Add Test</button></footer>
+        </article>
+
+        <article class="test-card reveal" data-category="Vitamin" data-keywords="vitamin d bone fatigue immunity">
+          <div class="test-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="7"/><path d="M20 4v7M20 29v7M4 20h7M29 20h7M9 9l5 5M26 26l5 5M31 9l-5 5M14 26l-5 5"/></svg></div>
+          <small>VITAMIN PROFILE</small>
+          <h3>Vitamin D</h3>
+          <p>Illustrative vitamin-D level assessment.</p>
+          <dl><div><dt>Preparation</dt><dd>No fasting</dd></div><div><dt>Report</dt><dd>48 hours*</dd></div></dl>
+          <footer><strong>₹899 <span>demo price</span></strong><button type="button" data-test="Vitamin D">Add Test</button></footer>
+        </article>
+
+        <article class="test-card reveal" data-category="Routine" data-keywords="liver lft bilirubin enzymes">
+          <div class="test-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 11c7-4 19-1 21 8 1 5-2 11-8 11-3 0-4-3-7-3-4 1-8-1-9-5-1-4 0-8 3-11Z"/></svg></div>
+          <small>ORGAN HEALTH</small>
+          <h3>Liver Function Test</h3>
+          <p>Illustrative enzymes and bilirubin profile.</p>
+          <dl><div><dt>Preparation</dt><dd>As advised</dd></div><div><dt>Report</dt><dd>24 hours*</dd></div></dl>
+          <footer><strong>₹649 <span>demo price</span></strong><button type="button" data-test="Liver Function Test">Add Test</button></footer>
+        </article>
+      </div>
+
+      <div class="empty-state" id="testEmpty" hidden>
+        <h3>No demo test found</h3>
+        <p>Try another name or book a callback for assistance.</p>
+        <button class="button button-primary" type="button" data-open-booking>Get Help</button>
+      </div>
+    </section>
+
+    <section class="packages section" id="packages">
+      <header class="section-heading reveal">
+        <div>
+          <p class="eyebrow dark">PREVENTIVE PACKAGES</p>
+          <h2>Health checks<br>for every life stage.</h2>
+        </div>
+        <p>Packages can be grouped by age, concern and lifestyle. Every test count and price below is fictional portfolio content.</p>
+      </header>
+
+      <div class="concern-tabs reveal" id="concernTabs">
+        <button class="active" type="button" data-package-filter="All">All</button>
+        <button type="button" data-package-filter="Essential">Essential</button>
+        <button type="button" data-package-filter="Women">Women</button>
+        <button type="button" data-package-filter="Senior">Senior</button>
+        <button type="button" data-package-filter="Heart">Heart</button>
+      </div>
+
+      <div class="package-grid">
+        <article class="package-card featured reveal" data-package-category="Essential">
+          <div class="package-top">
+            <span>POPULAR DEMO</span>
+            <small>ESSENTIAL</small>
+          </div>
+          <h3>Mediora Complete</h3>
+          <p>Broad preventive screening for everyday health awareness.</p>
+          <strong class="package-count">72 <span>demo parameters</span></strong>
+          <ul>
+            <li>Complete blood count</li>
+            <li>Liver and kidney profiles</li>
+            <li>Thyroid and diabetes screening</li>
+            <li>Lipid and vitamin overview</li>
+          </ul>
+          <div class="package-price"><s>₹3,999</s><strong>₹2,299</strong><small>illustrative price</small></div>
+          <button type="button" data-package="Mediora Complete">View Package</button>
+        </article>
+
+        <article class="package-card reveal" data-package-category="Women">
+          <div class="package-top"><small>WOMEN'S WELLNESS</small></div>
+          <h3>Her Health Plus</h3>
+          <p>Illustrative wellness screening for adult women.</p>
+          <strong class="package-count">58 <span>demo parameters</span></strong>
+          <ul>
+            <li>Blood and iron profile</li>
+            <li>Thyroid screening</li>
+            <li>Vitamin overview</li>
+            <li>Diabetes and lipid profile</li>
+          </ul>
+          <div class="package-price"><s>₹3,499</s><strong>₹1,999</strong><small>illustrative price</small></div>
+          <button type="button" data-package="Her Health Plus">View Package</button>
+        </article>
+
+        <article class="package-card reveal" data-package-category="Senior">
+          <div class="package-top"><small>SENIOR WELLNESS</small></div>
+          <h3>Golden Years Care</h3>
+          <p>Illustrative package for preventive senior-health review.</p>
+          <strong class="package-count">81 <span>demo parameters</span></strong>
+          <ul>
+            <li>Kidney and liver profiles</li>
+            <li>Cardiac risk markers</li>
+            <li>Diabetes monitoring</li>
+            <li>Bone and vitamin overview</li>
+          </ul>
+          <div class="package-price"><s>₹4,799</s><strong>₹2,899</strong><small>illustrative price</small></div>
+          <button type="button" data-package="Golden Years Care">View Package</button>
+        </article>
+
+        <article class="package-card reveal" data-package-category="Heart">
+          <div class="package-top"><small>HEART HEALTH</small></div>
+          <h3>Cardiac Insight</h3>
+          <p>Illustrative heart-risk and metabolic screening profile.</p>
+          <strong class="package-count">36 <span>demo parameters</span></strong>
+          <ul>
+            <li>Advanced lipid profile</li>
+            <li>Blood sugar overview</li>
+            <li>Inflammation marker demo</li>
+            <li>Liver and kidney baseline</li>
+          </ul>
+          <div class="package-price"><s>₹2,999</s><strong>₹1,799</strong><small>illustrative price</small></div>
+          <button type="button" data-package="Cardiac Insight">View Package</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-collection" id="home-collection">
+      <div class="collection-image reveal">
+        <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1500&q=88" alt="Healthcare professional preparing a home sample collection visit" loading="lazy" width="1400" height="1500">
+        <div class="collection-badge">
+          <span>4 STEPS</span>
+          <strong>From booking to report</strong>
+        </div>
+      </div>
+
+      <div class="collection-copy reveal">
+        <p class="eyebrow dark">HOME SAMPLE COLLECTION</p>
+        <h2>Care comes<br>to your door.</h2>
+        <p>A clear booking journey reduces hesitation and helps patients understand what happens before, during and after sample collection.</p>
+
+        <ol>
+          <li><span>01</span><div><strong>Choose tests</strong><p>Search a test, select a package or share a prescription.</p></div></li>
+          <li><span>02</span><div><strong>Pick a slot</strong><p>Select a convenient date and preferred time window.</p></div></li>
+          <li><span>03</span><div><strong>Sample collection</strong><p>A trained collector visits the shared address.</p></div></li>
+          <li><span>04</span><div><strong>Receive reports</strong><p>Demo report access illustrates a secure digital flow.</p></div></li>
+        </ol>
+
+        <button class="button button-primary" type="button" data-open-booking>Schedule Demo Collection</button>
+      </div>
+    </section>
+
+    <section class="quality section" id="quality">
+      <header class="section-heading reveal">
+        <div>
+          <p class="eyebrow dark">QUALITY COMMUNICATION</p>
+          <h2>Trust should be<br>easy to understand.</h2>
+        </div>
+        <p>This demo avoids claiming real accreditations. It shows where a verified lab can explain its quality systems, certifications and medical governance.</p>
+      </header>
+
+      <div class="quality-layout">
+        <div class="quality-photo reveal">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1500&q=88" alt="Clean modern diagnostic facility interior" loading="lazy" width="1400" height="1200">
+          <div class="quality-caption">
+            <small>REAL CLIENT VERSION</small>
+            <strong>Add verified lab and equipment photography</strong>
+          </div>
+        </div>
+
+        <div class="quality-cards">
+          <article class="reveal">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 33 9v10c0 9-5 14-13 17C12 33 7 28 7 19V9Z"/><path d="m14 20 4 4 8-9"/></svg>
+            <h3>Verified credentials</h3>
+            <p>Display only genuine accreditation numbers, certificates and validity details.</p>
+          </article>
+          <article class="reveal">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 31V10h24v21M5 31h30"/><path d="M14 16h4M22 16h4M14 22h4M22 22h4"/></svg>
+            <h3>Laboratory transparency</h3>
+            <p>Explain where samples are processed and how reports are reviewed.</p>
+          </article>
+          <article class="reveal">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="15" r="7"/><path d="M8 35c1-9 6-13 12-13s11 4 12 13"/></svg>
+            <h3>Medical leadership</h3>
+            <p>Introduce verified pathologists and clinical specialists with credentials.</p>
+          </article>
+          <article class="reveal">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 5h20v30H10z"/><path d="M14 12h12M14 18h12M14 24h8"/></svg>
+            <h3>Clear report guidance</h3>
+            <p>Show report formats, turnaround notes and support pathways without medical promises.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="report-banner">
+      <div class="report-copy reveal">
+        <p class="eyebrow">DIGITAL REPORT EXPERIENCE</p>
+        <h2>Your reports,<br>when you need them.</h2>
+        <p>The report portal in this demo does not store patient data. It demonstrates login, status and download touchpoints for a real diagnostic website.</p>
+        <button class="button button-light" type="button" data-open-report>Open Report Demo</button>
+      </div>
+
+      <div class="report-ui reveal" aria-label="Illustrative report dashboard">
+        <div class="report-ui-head">
+          <img src="assets/logo-mark.svg" alt="">
+          <div><strong>MEDIORA REPORTS</strong><small>DEMO PATIENT VIEW</small></div>
+        </div>
+        <div class="report-patient">
+          <span>Patient</span><strong>Demo User</strong><small>Order MD-240718</small>
+        </div>
+        <div class="report-status">
+          <div><span>Sample collected</span><b>Complete</b></div>
+          <div><span>Lab processing</span><b>Complete</b></div>
+          <div><span>Medical review</span><b>In progress</b></div>
+        </div>
+        <button type="button" data-open-report>View Demo Report</button>
+      </div>
+    </section>
+
+    <section class="locator section" id="locator">
+      <header class="section-heading reveal">
+        <div>
+          <p class="eyebrow dark">DEMO LAB LOCATOR</p>
+          <h2>Find care<br>closer to home.</h2>
+        </div>
+        <p>In a client version, this section can use verified branches, opening hours, directions and collection-centre services.</p>
+      </header>
+
+      <div class="locator-layout">
+        <div class="locator-map reveal">
+          <div class="map-grid"></div>
+          <span class="map-line line-one"></span>
+          <span class="map-line line-two"></span>
+          <span class="map-pin pin-one"><img src="assets/logo-mark-light.svg" alt=""></span>
+          <span class="map-pin pin-two"><img src="assets/logo-mark-light.svg" alt=""></span>
+          <span class="map-pin pin-three"><img src="assets/logo-mark-light.svg" alt=""></span>
+          <small>FICTIONAL MAP · NO REAL BRANCHES</small>
+        </div>
+
+        <div class="centre-list reveal">
+          <label>
+            Search demo centre
+            <input id="centreSearch" type="search" placeholder="Enter area or city">
+          </label>
+
+          <article data-centre="central city main laboratory">
+            <div><small>MAIN LAB · DEMO</small><h3>Mediora Central</h3><p>Imaging-ready layout · Home collection support</p></div>
+            <button type="button" data-enquiry="Mediora Central demo location">Enquire</button>
+          </article>
+
+          <article data-centre="north family collection centre">
+            <div><small>COLLECTION CENTRE · DEMO</small><h3>Mediora North</h3><p>Routine tests · Preventive packages</p></div>
+            <button type="button" data-enquiry="Mediora North demo location">Enquire</button>
+          </article>
+
+          <article data-centre="lake road wellness diagnostics">
+            <div><small>WELLNESS CENTRE · DEMO</small><h3>Mediora Lake Road</h3><p>Health checks · Corporate appointments</p></div>
+            <button type="button" data-enquiry="Mediora Lake Road demo location">Enquire</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="corporate" id="corporate">
+      <div class="corporate-image reveal">
+        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1500&q=88" alt="Corporate team discussing workplace wellness" loading="lazy" width="1400" height="1200">
+      </div>
+
+      <div class="corporate-copy reveal">
+        <p class="eyebrow dark">CORPORATE WELLNESS</p>
+        <h2>Health programs<br>built for teams.</h2>
+        <p>Showcase annual health checks, on-site collection camps, pre-employment screening and employee report coordination.</p>
+
+        <div class="corporate-points">
+          <span>On-site sample collection</span>
+          <span>Custom package planning</span>
+          <span>Employee scheduling support</span>
+          <span>Consolidated demo dashboards</span>
+        </div>
+
+        <button class="button button-primary" type="button" data-enquiry="Corporate Wellness Website Section">Request Corporate Demo</button>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <header class="faq-heading reveal">
+        <p class="eyebrow dark">FREQUENT QUESTIONS</p>
+        <h2>Simple answers<br>before booking.</h2>
+      </header>
+
+      <div class="faq-list reveal">
+        <article>
+          <button type="button" aria-expanded="false"><span>How does home sample collection work?</span><b>+</b></button>
+          <div><p>Select a test or package, share patient details, choose a slot and confirm the address. This demo sends the enquiry to AJAYNXT through WhatsApp.</p></div>
+        </article>
+        <article>
+          <button type="button" aria-expanded="false"><span>Are the displayed prices and turnaround times real?</span><b>+</b></button>
+          <div><p>No. Every price, test count, report time and centre shown here is fictional portfolio content.</p></div>
+        </article>
+        <article>
+          <button type="button" aria-expanded="false"><span>Does this website store medical reports?</span><b>+</b></button>
+          <div><p>No. The report area is a front-end demonstration and does not collect or store patient health information.</p></div>
+        </article>
+        <article>
+          <button type="button" aria-expanded="false"><span>Can this be converted into a real lab website?</span><b>+</b></button>
+          <div><p>Yes. AJAYNXT can replace the demo content with verified tests, branches, pricing, booking workflows and client-approved integrations.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="website-price section" id="website-price">
+      <div class="price-intro reveal">
+        <p class="eyebrow dark">DESIGNED BY AJAYNXT</p>
+        <h2>Need a website<br>for your lab?</h2>
+        <p>Get your own diagnostic website with verified tests, package catalogue, home collection booking, branch locator, WhatsApp enquiries, report portal UI and admin-ready structure.</p>
+
+        <div class="contact-grid">
+          <a href="tel:+919929562585"><small>CALL / WHATSAPP</small><strong>+91 99295 62585</strong></a>
+          <a href="mailto:ajayx3neha@gmail.com"><small>EMAIL</small><strong>ajayx3neha@gmail.com</strong></a>
+          <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="noopener"><small>INSTAGRAM</small><strong>@ajay_nxt_</strong></a>
+          <a href="https://ajaynxt.com/" target="_blank" rel="noopener"><small>PORTFOLIO</small><strong>AJAYNXT.COM</strong></a>
+        </div>
+      </div>
+
+      <form class="price-form reveal" id="priceForm" novalidate>
+        <div class="form-heading">
+          <small>DIAGNOSTIC WEBSITE PROJECT</small>
+          <h3>Ask website price</h3>
+          <p>Your details will open in WhatsApp, ready to send.</p>
+        </div>
+
+        <label>
+          Full name
+          <input name="name" autocomplete="name" required>
+          <span class="field-error"></span>
+        </label>
+
+        <label>
+          Phone / WhatsApp
+          <input name="phone" inputmode="tel" autocomplete="tel" required>
+          <span class="field-error"></span>
+        </label>
+
+        <label>
+          Lab / Business name
+          <input name="business" autocomplete="organization">
+        </label>
+
+        <label>
+          Website requirement
+          <select name="type">
+            <option>Diagnostic Lab Website</option>
+            <option>Pathology Centre Website</option>
+            <option>Home Collection Website</option>
+            <option>Lab Website + Admin Panel</option>
+            <option>Hospital Diagnostics Section</option>
+            <option>Custom Requirement</option>
+          </select>
+        </label>
+
+        <label class="full">
+          Project details
+          <textarea name="message" rows="5" placeholder="Tests, packages, branches, booking flow, report login or other requirements"></textarea>
+        </label>
+
+        <button class="button button-primary full" type="submit">Ask Price on WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <img src="assets/logo-mark-light.svg" alt="" width="58" height="58">
+      <strong>MEDIORA</strong>
+      <small>FICTIONAL DIAGNOSTICS WEBSITE CONCEPT</small>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <strong>EXPLORE</strong>
+      <a href="#tests">Tests</a>
+      <a href="#packages">Health Packages</a>
+      <a href="#home-collection">Home Collection</a>
+      <a href="#quality">Quality</a>
+      <a href="#corporate">Corporate Wellness</a>
+    </nav>
+
+    <div class="footer-contact">
+      <strong>AJAYNXT</strong>
+      <a href="https://ajaynxt.com/" target="_blank" rel="noopener">ajaynxt.com</a>
+      <a href="tel:+919929562585">+91 99295 62585</a>
+      <a href="mailto:ajayx3neha@gmail.com">ajayx3neha@gmail.com</a>
+      <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="noopener">@ajay_nxt_</a>
+    </div>
+
+    <p class="footer-note">This is an AJAYNXT portfolio demo, not an operational diagnostic service. Brand, prices, tests, packages, locations, credentials, turnaround times and report data are fictional. Replace all content with verified client information and complete medical, privacy, security and legal review before commercial use.</p>
+  </footer>
+
+  <div class="mobile-actions">
+    <a href="tel:+919929562585">Call</a>
+    <a href="https://wa.me/919929562585?text=Hello%20Ajay%2C%20I%20want%20a%20diagnostic%20lab%20website." target="_blank" rel="noopener">WhatsApp</a>
+    <button type="button" data-open-report>Reports</button>
+    <button type="button" data-open-booking>Book Test</button>
+  </div>
+
+  <div class="selection-dock" id="selectionDock" hidden>
+    <div><small>SELECTED DEMO ITEM</small><strong id="selectionText">Test</strong></div>
+    <button type="button" data-open-booking>Continue Booking</button>
+    <button type="button" id="clearSelection" aria-label="Clear selected item">×</button>
+  </div>
+
+  <dialog class="booking-modal" id="bookingModal">
+    <button class="modal-close" id="bookingClose" type="button" aria-label="Close booking form">×</button>
+
+    <div class="booking-side">
+      <img src="assets/logo-mark-light.svg" alt="">
+      <small>MEDIORA DIAGNOSTICS · DEMO</small>
+      <h2>Book care<br>at your pace.</h2>
+      <p>No medical service is provided. This form demonstrates a home-collection enquiry flow.</p>
+    </div>
+
+    <form class="booking-form" id="bookingForm" novalidate>
+      <div class="form-heading">
+        <small>HOME COLLECTION · DEMO</small>
+        <h3>Schedule a visit</h3>
+      </div>
+
+      <label>
+        Patient name
+        <input name="name" autocomplete="name" required>
+        <span class="field-error"></span>
+      </label>
+
+      <label>
+        Phone / WhatsApp
+        <input name="phone" inputmode="tel" autocomplete="tel" required>
+        <span class="field-error"></span>
+      </label>
+
+      <label>
+        Selected test / package
+        <input name="selection" id="bookingSelection" value="General Test Enquiry">
+      </label>
+
+      <label>
+        Preferred date
+        <input name="date" type="date" required>
+        <span class="field-error"></span>
+      </label>
+
+      <label>
+        Preferred slot
+        <select name="slot">
+          <option>07:00 AM – 09:00 AM</option>
+          <option>09:00 AM – 11:00 AM</option>
+          <option>11:00 AM – 01:00 PM</option>
+          <option>02:00 PM – 04:00 PM</option>
+          <option>04:00 PM – 06:00 PM</option>
+        </select>
+      </label>
+
+      <label>
+        Collection type
+        <select name="collection">
+          <option>Home Collection</option>
+          <option>Visit Demo Centre</option>
+          <option>Need Assistance</option>
+        </select>
+      </label>
+
+      <label class="full">
+        Address / Notes
+        <textarea name="notes" rows="4" placeholder="Area, landmark, preparation question or other note"></textarea>
+      </label>
+
+      <label class="consent full">
+        <input name="consent" type="checkbox" required>
+        <span>I understand this is a portfolio demo and not a real medical booking.</span>
+        <span class="field-error"></span>
+      </label>
+
+      <button class="button button-primary full" type="submit">Send Demo Enquiry on WhatsApp</button>
+    </form>
+  </dialog>
+
+  <dialog class="package-modal" id="packageModal">
+    <button class="modal-close modal-close-dark" id="packageClose" type="button" aria-label="Close package details">×</button>
+    <div class="package-modal-art">
+      <img src="assets/logo-mark-light.svg" alt="">
+      <span>PREVENTIVE HEALTH · DEMO</span>
+      <strong id="packageModalCount">72</strong>
+      <small>ILLUSTRATIVE PARAMETERS</small>
+    </div>
+    <div class="package-modal-copy">
+      <p class="eyebrow dark">PACKAGE DETAIL</p>
+      <h2 id="packageModalTitle">Mediora Complete</h2>
+      <p>All test counts, prices and preparation guidance are fictional. A real website should use verified laboratory data and clinical review.</p>
+      <ul>
+        <li>Easy-to-scan included tests</li>
+        <li>Preparation and sample guidance</li>
+        <li>Home collection eligibility</li>
+        <li>Transparent verified pricing</li>
+      </ul>
+      <button class="button button-primary" type="button" id="selectPackage">Select Demo Package</button>
+    </div>
+  </dialog>
+
+  <dialog class="report-modal" id="reportModal">
+    <button class="modal-close modal-close-dark" id="reportClose" type="button" aria-label="Close report demo">×</button>
+    <div class="report-login">
+      <img src="assets/logo-mark.svg" alt="" width="70" height="70">
+      <small>DIGITAL REPORTS · DEMO ONLY</small>
+      <h2>Access your reports</h2>
+      <p>This demo does not store or retrieve real patient information.</p>
+
+      <label>Demo mobile number<input value="9999999999" readonly></label>
+      <label>Demo order ID<input value="MD-240718" readonly></label>
+      <button class="button button-primary" type="button" id="openDemoReport">Open Sample Status</button>
+    </div>
+
+    <div class="report-result" id="reportResult" hidden>
+      <div class="report-result-head">
+        <img src="assets/logo-mark.svg" alt="">
+        <div><strong>Mediora Diagnostics</strong><small>Sample report interface</small></div>
+      </div>
+      <div class="patient-row"><span>Patient</span><strong>Demo User</strong><span>Order</span><strong>MD-240718</strong></div>
+      <div class="status-timeline">
+        <article class="done"><span></span><div><strong>Sample collected</strong><small>Completed · Demo timestamp</small></div></article>
+        <article class="done"><span></span><div><strong>Laboratory processing</strong><small>Completed · Demo timestamp</small></div></article>
+        <article class="active"><span></span><div><strong>Medical review</strong><small>In progress · Demo status</small></div></article>
+        <article><span></span><div><strong>Report ready</strong><small>Pending</small></div></article>
+      </div>
+      <p>No downloadable medical report is generated in this portfolio demo.</p>
+    </div>
+  </dialog>
+
+  <dialog class="prescription-modal" id="prescriptionModal">
+    <button class="modal-close modal-close-dark" id="prescriptionClose" type="button" aria-label="Close prescription demo">×</button>
+    <div class="prescription-copy">
+      <p class="eyebrow dark">PRESCRIPTION ASSISTANCE · DEMO</p>
+      <h2>Share a test request.</h2>
+      <p>This demo does not upload or store files. Use the WhatsApp button to discuss how a secure upload workflow can be added to a real website.</p>
+      <div class="fake-upload">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 4h18l8 8v32H12z"/><path d="M30 4v10h10M24 34V20M18 26l6-6 6 6"/></svg>
+        <strong>Secure upload placeholder</strong>
+        <span>PDF, JPG or PNG in a real implementation</span>
+      </div>
+      <a class="button button-primary" href="https://wa.me/919929562585?text=Hello%20Ajay%2C%20I%20am%20viewing%20the%20Mediora%20Diagnostics%20demo.%20I%20want%20a%20secure%20prescription-upload%20feature." target="_blank" rel="noopener">Discuss This Feature</a>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
